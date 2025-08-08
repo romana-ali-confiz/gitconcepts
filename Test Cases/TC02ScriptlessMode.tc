@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02ScriptlessMode</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>45cf60c4-f4a0-4a97-94b2-30391b3ef26a</testCaseGuid>
+</TestCaseEntity>
